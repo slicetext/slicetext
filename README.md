@@ -1,6 +1,4 @@
-# Hello, I'm Theo
-## 💻 A programmer and Linux user
-I enjoy working on tools, such as languages or engines.
+# I'm Theo Kozak
+I'm in Software Engineering class at EPIC Campus. Right now I'm working with EPIC on a 3u Cubesat. I'm in charge of downlinking the data by adding error correction and compressing it.
 
-[![My Skills](https://skillicons.dev/icons?i=linux,neovim,godot,cpp,rust,java,bash)](https://skillicons.dev)
-
+I like to use tools such as C++ and Neovim.
